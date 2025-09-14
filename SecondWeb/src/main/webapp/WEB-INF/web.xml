@@ -1,0 +1,28 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="5.0">
+
+  <!-- First Servlet (DemoServlet) -->
+  <servlet>
+    <servlet-name>FirstServlet</servlet-name>
+    <servlet-class>com.servlet.FistServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>FirstServlet</servlet-name>
+    <url-pattern>/first</url-pattern>
+  </servlet-mapping>
+
+  <!-- Second Servlet -->
+  <servlet>
+    <servlet-name>SecondServlet</servlet-name>
+    <servlet-class>com.servlet.SecondServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SecondServlet</servlet-name>
+    <url-pattern>/second</url-pattern>
+  </servlet-mapping>
+
+  <!-- Welcome page -->
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+
+</web-app>

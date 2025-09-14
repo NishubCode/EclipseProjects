@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Calculator</title>
+</head>
+<body>
+    <h2>Arithmetic Calculator</h2>
+    <form action="calculate" method="post">
+        <label>Enter First Number:</label>
+        <input type="text" name="num1" required><br><br>
+
+        <label>Enter Second Number:</label>
+        <input type="text" name="num2" required><br><br>
+
+        <label>Select Operation:</label>
+        <select name="operator" required>
+            <option value="+">Addition (+)</option>
+            <option value="-">Subtraction (-)</option>
+            <option value="*">Multiplication (*)</option>
+            <option value="/">Division (/)</option>
+        </select><br><br>
+
+        <input type="submit" value="Calculate">
+    </form>
+</body>
+</html>

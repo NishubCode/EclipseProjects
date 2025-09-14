@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operation</title>
+    <style>
+        body { font-family: Arial; text-align: center; padding-top: 40px; }
+        .container {
+            width: 350px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px lightgray;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h2>Arithmetic Operation</h2>
+    <div class="container">
+        <form action="calculate" method="post">
+            <label>First Number:</label>
+            <input type="text" name="num1" required><br>
+
+            <label>Second Number:</label>
+            <input type="text" name="num2" required><br>
+
+            <label>Operation:</label>
+            <select name="operation">
+                <option value="add">Add</option>
+                <option value="subtract">Subtract</option>
+                <option value="multiply">Multiply</option>
+                <option value="divide">Divide</option>
+            </select><br>
+
+            <button type="submit">Calculate</button>
+        </form>
+    </div>
+</body>
+</html>

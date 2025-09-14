@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arithmetic Operation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+            background: #f1f1f1;
+        }
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        input, select {
+            padding: 10px;
+            margin: 10px;
+            width: 100%;
+        }
+        button {
+            background-color: #007bff;
+            border: none;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Arithmetic Operation</h2>
+    <form action="CalculateServlet" method="post">
+        <label>First Number:</label>
+        <input type="number" name="num1" required><br>
+        <label>Second Number:</label>
+        <input type="number" name="num2" required><br>
+        <label>Operation:</label>
+        <select name="operation">
+            <option value="add">Add</option>
+            <option value="sub">Subtract</option>
+            <option value="mul">Multiply</option>
+            <option value="div">Divide</option>
+        </select><br>
+        <button type="submit">Calculate</button>
+    </form>
+</body>
+</html>
